@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Team Availability Tracker</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b);
+
+    min-height:100vh;
+    padding:40px;
+}
+
+h1{
+
+    text-align:center;
+    color:white;
+    margin-bottom:40px;
+}
+
+.container{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+
+    width:280px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.25);
+}
+
+.avatar{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:#ddd;
+
+    margin:auto;
+
+    margin-bottom:15px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+}
+
+.name{
+
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.status{
+
+    padding:8px;
+    border-radius:20px;
+    color:white;
+    margin-bottom:15px;
+}
+
+.available{
+    background:#22c55e;
+}
+
+.unavailable{
+    background:#ef4444;
+}
+
+button{
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#3b82f6;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>👥 Team Availability Tracker</h1>
+
+<div id="teamContainer"
+     class="container">
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
